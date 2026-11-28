@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-11-28T01:15:45.691Z",
+ "scrapedAt": "2026-11-28T20:40:22.041Z",
  "leagues": [
   {
    "name": "Staffordshire Junior Football League",
@@ -41,6 +41,29 @@
  ],
  "results": [
   {
+   "id": "31096801",
+   "type": "League",
+   "date": "2026-11-28",
+   "time": "09:00",
+   "competition": "Under 10",
+   "home": {
+    "id": "fusion-fc-u10-fusion-fc-pu-black",
+    "name": "Fusion FC U10 Fusion FC PU Black"
+   },
+   "away": {
+    "id": "newcastle-town-juniors-u10-development",
+    "name": "Newcastle Town Juniors U10 Development"
+   },
+   "venue": null,
+   "status": null,
+   "hidden": true,
+   "homeScore": null,
+   "awayScore": null,
+   "penalties": null,
+   "afterExtraTime": false,
+   "league": "Staffordshire Junior Football League"
+  },
+  {
    "id": "31096808",
    "type": "League",
    "date": "2026-11-28",
@@ -64,6 +87,29 @@
    "league": "Staffordshire Junior Football League"
   },
   {
+   "id": "31096786",
+   "type": "League",
+   "date": "2026-11-28",
+   "time": "09:00",
+   "competition": "Under 9",
+   "home": {
+    "id": "dna-football-club-sporting",
+    "name": "DNA Football Club Sporting"
+   },
+   "away": {
+    "id": "fusion-fc-u9-fusion-fc-white",
+    "name": "Fusion FC U9 Fusion FC White"
+   },
+   "venue": null,
+   "status": null,
+   "hidden": true,
+   "homeScore": null,
+   "awayScore": null,
+   "penalties": null,
+   "afterExtraTime": false,
+   "league": "Staffordshire Junior Football League"
+  },
+  {
    "id": "31096769",
    "type": "League",
    "date": "2026-11-28",
@@ -80,6 +126,29 @@
    "venue": null,
    "status": "Postponed",
    "hidden": false,
+   "homeScore": null,
+   "awayScore": null,
+   "penalties": null,
+   "afterExtraTime": false,
+   "league": "Staffordshire Junior Football League"
+  },
+  {
+   "id": "31096788",
+   "type": "League",
+   "date": "2026-11-28",
+   "time": "09:00",
+   "competition": "Under 8",
+   "home": {
+    "id": "fusion-fc-u8-fusion-fc-white",
+    "name": "Fusion FC U8 Fusion FC White"
+   },
+   "away": {
+    "id": "x-cel-u8-x-cel-football-lions",
+    "name": "X-CEL U8 X- CEL Football Lions"
+   },
+   "venue": null,
+   "status": null,
+   "hidden": true,
    "homeScore": null,
    "awayScore": null,
    "penalties": null,
@@ -4703,24 +4772,6 @@
    "league": "Staffordshire Junior Football League"
   },
   {
-   "id": "31096801",
-   "type": "League",
-   "date": "2026-11-28",
-   "time": "09:00",
-   "competition": "Under 10",
-   "home": {
-    "id": "fusion-fc-u10-fusion-fc-pu-black",
-    "name": "Fusion FC U10 Fusion FC PU Black"
-   },
-   "away": {
-    "id": "newcastle-town-juniors-u10-development",
-    "name": "Newcastle Town Juniors U10 Development"
-   },
-   "venue": "DIMENSIONS LEISURE CENTRE",
-   "status": null,
-   "league": "Staffordshire Junior Football League"
-  },
-  {
    "id": "31096808",
    "type": "League",
    "date": "2026-11-28",
@@ -4793,24 +4844,6 @@
    "league": "Staffordshire Junior Football League"
   },
   {
-   "id": "31096786",
-   "type": "League",
-   "date": "2026-11-28",
-   "time": "09:00",
-   "competition": "Under 9",
-   "home": {
-    "id": "dna-football-club-sporting",
-    "name": "DNA Football Club Sporting"
-   },
-   "away": {
-    "id": "fusion-fc-u9-fusion-fc-white",
-    "name": "Fusion FC U9 Fusion FC White"
-   },
-   "venue": "ALSAGER LEISURE CENTRE",
-   "status": null,
-   "league": "Staffordshire Junior Football League"
-  },
-  {
    "id": "31096769",
    "type": "League",
    "date": "2026-11-28",
@@ -4826,24 +4859,6 @@
    },
    "venue": "ALSAGER LEISURE CENTRE",
    "status": "Postponed Match Notes: DNA request",
-   "league": "Staffordshire Junior Football League"
-  },
-  {
-   "id": "31096788",
-   "type": "League",
-   "date": "2026-11-28",
-   "time": "09:00",
-   "competition": "Under 8",
-   "home": {
-    "id": "fusion-fc-u8-fusion-fc-white",
-    "name": "Fusion FC U8 Fusion FC White"
-   },
-   "away": {
-    "id": "x-cel-u8-x-cel-football-lions",
-    "name": "X-CEL U8 X- CEL Football Lions"
-   },
-   "venue": "DIMENSIONS LEISURE CENTRE",
-   "status": null,
    "league": "Staffordshire Junior Football League"
   },
   {
