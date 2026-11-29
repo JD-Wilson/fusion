@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-11-28T20:40:22.041Z",
+ "scrapedAt": "2026-11-29T21:01:57.847Z",
  "leagues": [
   {
    "name": "Staffordshire Junior Football League",
@@ -30,6 +30,7 @@
   "Fusion FC U11",
   "Fusion FC U7 Fusion FC Black",
   "Fusion FC U7 Fusion FC Green",
+  "Fusion FC U7 Fusion FC U7 White",
   "Fusion FC U8 Black",
   "Fusion FC U8 Fusion FC",
   "Fusion FC U8 Fusion FC White",
@@ -40,6 +41,29 @@
   "Fusion FC U9 Fusion FC White"
  ],
  "results": [
+  {
+   "id": "31096804",
+   "type": "League",
+   "date": "2026-11-28",
+   "time": "10:15",
+   "competition": "Under 10",
+   "home": {
+    "id": "crewe-town-football-club-u10-titans-sat",
+    "name": "Crewe Town Football Club U10 Titans (sat"
+   },
+   "away": {
+    "id": "fusion-fc-u10-fusion-fc-pu",
+    "name": "Fusion FC U10 Fusion FC PU"
+   },
+   "venue": null,
+   "status": null,
+   "hidden": true,
+   "homeScore": null,
+   "awayScore": null,
+   "penalties": null,
+   "afterExtraTime": false,
+   "league": "Staffordshire Junior Football League"
+  },
   {
    "id": "31096801",
    "type": "League",
@@ -1948,6 +1972,236 @@
    "penalties": null,
    "afterExtraTime": false,
    "league": "Staffordshire Junior Football League"
+  },
+  {
+   "id": "30990318",
+   "type": "League",
+   "date": "2026-11-29",
+   "time": "13:00",
+   "competition": "Under 8",
+   "home": {
+    "id": "dl-ballerz-u8-dynamites-x",
+    "name": "DL BallerZ U8 Dynamites X"
+   },
+   "away": {
+    "id": "fusion-fc-u8-black",
+    "name": "Fusion FC U8 Black"
+   },
+   "venue": null,
+   "status": null,
+   "hidden": true,
+   "homeScore": null,
+   "awayScore": null,
+   "penalties": null,
+   "afterExtraTime": false,
+   "league": "North Staffs Junior Youth League"
+  },
+  {
+   "id": "30990374",
+   "type": "League",
+   "date": "2026-11-29",
+   "time": "13:00",
+   "competition": "Under 8",
+   "home": {
+    "id": "dl-ballerz-u8-dortmund",
+    "name": "DL BallerZ U8 Dortmund"
+   },
+   "away": {
+    "id": "fusion-fc-u8-green",
+    "name": "Fusion FC U8 Green"
+   },
+   "venue": null,
+   "status": null,
+   "hidden": true,
+   "homeScore": null,
+   "awayScore": null,
+   "penalties": null,
+   "afterExtraTime": false,
+   "league": "North Staffs Junior Youth League"
+  },
+  {
+   "id": "30990332",
+   "type": "League",
+   "date": "2026-11-29",
+   "time": "10:10",
+   "competition": "Under 9",
+   "home": {
+    "id": "fusion-fc-u9",
+    "name": "Fusion FC U9"
+   },
+   "away": {
+    "id": "cheadle-s-m-u-youth-u9-white",
+    "name": "Cheadle S.M.U. Youth U9 White"
+   },
+   "venue": null,
+   "status": null,
+   "hidden": true,
+   "homeScore": null,
+   "awayScore": null,
+   "penalties": null,
+   "afterExtraTime": false,
+   "league": "North Staffs Junior Youth League"
+  },
+  {
+   "id": "30990333",
+   "type": "League",
+   "date": "2026-11-29",
+   "time": "10:10",
+   "competition": "Under 9",
+   "home": {
+    "id": "fusion-fc-u9-fusion-fc-black",
+    "name": "Fusion FC U9 Fusion FC Black"
+   },
+   "away": {
+    "id": "newcastle-town-juniors-u9-evolution",
+    "name": "Newcastle Town Juniors U9 Evolution"
+   },
+   "venue": null,
+   "status": null,
+   "hidden": true,
+   "homeScore": null,
+   "awayScore": null,
+   "penalties": null,
+   "afterExtraTime": false,
+   "league": "North Staffs Junior Youth League"
+  },
+  {
+   "id": "30990334",
+   "type": "League",
+   "date": "2026-11-29",
+   "time": "09:00",
+   "competition": "Under 9",
+   "home": {
+    "id": "fusion-fc-u9-fusion-fc-green",
+    "name": "Fusion FC U9 Fusion FC Green"
+   },
+   "away": {
+    "id": "walton-warriors-fc-u9",
+    "name": "Walton Warriors FC U9"
+   },
+   "venue": null,
+   "status": null,
+   "hidden": true,
+   "homeScore": null,
+   "awayScore": null,
+   "penalties": null,
+   "afterExtraTime": false,
+   "league": "North Staffs Junior Youth League"
+  },
+  {
+   "id": "30990315",
+   "type": "League",
+   "date": "2026-11-29",
+   "time": "11:30",
+   "competition": "Under 10",
+   "home": {
+    "id": "city-of-stoke-girls-u11-girls",
+    "name": "City of Stoke Girls U11 Girls"
+   },
+   "away": {
+    "id": "fusion-fc-u10-silver",
+    "name": "Fusion FC U10 Silver"
+   },
+   "venue": null,
+   "status": null,
+   "hidden": true,
+   "homeScore": null,
+   "awayScore": null,
+   "penalties": null,
+   "afterExtraTime": false,
+   "league": "North Staffs Junior Youth League"
+  },
+  {
+   "id": "30990346",
+   "type": "League",
+   "date": "2026-11-29",
+   "time": "09:30",
+   "competition": "Under 10",
+   "home": {
+    "id": "leek-c-s-o-b-youth-u10-wolves",
+    "name": "Leek C.S.O.B Youth U10 Wolves"
+   },
+   "away": {
+    "id": "fusion-fc-u10-black",
+    "name": "Fusion FC U10 Black"
+   },
+   "venue": null,
+   "status": null,
+   "hidden": true,
+   "homeScore": null,
+   "awayScore": null,
+   "penalties": null,
+   "afterExtraTime": false,
+   "league": "North Staffs Junior Youth League"
+  },
+  {
+   "id": "30990328",
+   "type": "League",
+   "date": "2026-11-29",
+   "time": "09:00",
+   "competition": "Under 10",
+   "home": {
+    "id": "fusion-fc-u10-green",
+    "name": "Fusion FC U10 Green"
+   },
+   "away": {
+    "id": "newcastle-strikers-u10-yellow",
+    "name": "Newcastle Strikers U10 Yellow"
+   },
+   "venue": null,
+   "status": null,
+   "hidden": true,
+   "homeScore": null,
+   "awayScore": null,
+   "penalties": null,
+   "afterExtraTime": false,
+   "league": "North Staffs Junior Youth League"
+  },
+  {
+   "id": "30990329",
+   "type": "League",
+   "date": "2026-11-29",
+   "time": "09:00",
+   "competition": "Under 10",
+   "home": {
+    "id": "fusion-fc-u10-pu-green",
+    "name": "Fusion FC U10 PU Green"
+   },
+   "away": {
+    "id": "fc33-united-u10-reds",
+    "name": "FC33 United U10 Reds"
+   },
+   "venue": null,
+   "status": null,
+   "hidden": true,
+   "homeScore": null,
+   "awayScore": null,
+   "penalties": null,
+   "afterExtraTime": false,
+   "league": "North Staffs Junior Youth League"
+  },
+  {
+   "id": "30990310",
+   "type": "League",
+   "date": "2026-11-29",
+   "time": "10:15",
+   "competition": "Under 11",
+   "home": {
+    "id": "cheadle-s-m-u-youth-u11-blue",
+    "name": "Cheadle S.M.U. Youth U11 Blue"
+   },
+   "away": {
+    "id": "fusion-fc-u11",
+    "name": "Fusion FC U11"
+   },
+   "venue": null,
+   "status": null,
+   "hidden": true,
+   "homeScore": null,
+   "awayScore": null,
+   "penalties": null,
+   "afterExtraTime": false,
+   "league": "North Staffs Junior Youth League"
   },
   {
    "id": "30990229",
@@ -4808,24 +5062,6 @@
    "league": "Staffordshire Junior Football League"
   },
   {
-   "id": "31096804",
-   "type": "League",
-   "date": "2026-11-28",
-   "time": "10:15",
-   "competition": "Under 10",
-   "home": {
-    "id": "crewe-town-football-club-u10-titans-sat",
-    "name": "Crewe Town Football Club U10 Titans (sat"
-   },
-   "away": {
-    "id": "fusion-fc-u10-fusion-fc-pu",
-    "name": "Fusion FC U10 Fusion FC PU"
-   },
-   "venue": "BRINE LEAS SCHOOL",
-   "status": null,
-   "league": "Staffordshire Junior Football League"
-  },
-  {
    "id": "31096785",
    "type": "League",
    "date": "2026-11-28",
@@ -5492,236 +5728,20 @@
    "league": "North Staffs Junior Youth League"
   },
   {
-   "id": "30990331",
+   "id": "31248755",
    "type": "League",
-   "date": "2026-11-29",
-   "time": "10:10",
+   "date": "2026-12-06",
+   "time": "00:00",
    "competition": "Under 7",
    "home": {
-    "id": "fusion-fc-u7-fusion-fc-green",
-    "name": "Fusion FC U7 Fusion FC Green"
+    "id": "newcastle-wanderers-u7",
+    "name": "Newcastle Wanderers U7"
    },
    "away": {
-    "id": "bradwell-youth-u7-green",
-    "name": "Bradwell (Youth) U7 Green"
+    "id": "fusion-fc-u7-fusion-fc-u7-white",
+    "name": "Fusion FC U7 Fusion FC U7 White"
    },
-   "venue": "ST LUKES C OF E ACADEMY",
-   "status": null,
-   "league": "North Staffs Junior Youth League"
-  },
-  {
-   "id": "30990330",
-   "type": "League",
-   "date": "2026-11-29",
-   "time": "10:30",
-   "competition": "Under 7",
-   "home": {
-    "id": "fusion-fc-u7-fusion-fc-black",
-    "name": "Fusion FC U7 Fusion FC Black"
-   },
-   "away": {
-    "id": "newcastle-town-juniors-u7-evolution",
-    "name": "Newcastle Town Juniors U7 Evolution"
-   },
-   "venue": "ST LUKES C OF E ACADEMY",
-   "status": null,
-   "league": "North Staffs Junior Youth League"
-  },
-  {
-   "id": "30990318",
-   "type": "League",
-   "date": "2026-11-29",
-   "time": "13:00",
-   "competition": "Under 8",
-   "home": {
-    "id": "dl-ballerz-u8-dynamites-x",
-    "name": "DL BallerZ U8 Dynamites X"
-   },
-   "away": {
-    "id": "fusion-fc-u8-black",
-    "name": "Fusion FC U8 Black"
-   },
-   "venue": "BIRCHES HEAD ACADEMY",
-   "status": null,
-   "league": "North Staffs Junior Youth League"
-  },
-  {
-   "id": "30990374",
-   "type": "League",
-   "date": "2026-11-29",
-   "time": "13:00",
-   "competition": "Under 8",
-   "home": {
-    "id": "dl-ballerz-u8-dortmund",
-    "name": "DL BallerZ U8 Dortmund"
-   },
-   "away": {
-    "id": "fusion-fc-u8-green",
-    "name": "Fusion FC U8 Green"
-   },
-   "venue": "BIRCHES HEAD ACADEMY",
-   "status": null,
-   "league": "North Staffs Junior Youth League"
-  },
-  {
-   "id": "30990334",
-   "type": "League",
-   "date": "2026-11-29",
-   "time": "09:00",
-   "competition": "Under 9",
-   "home": {
-    "id": "fusion-fc-u9-fusion-fc-green",
-    "name": "Fusion FC U9 Fusion FC Green"
-   },
-   "away": {
-    "id": "walton-warriors-fc-u9",
-    "name": "Walton Warriors FC U9"
-   },
-   "venue": "DIMENSIONS LEISURE CENTRE",
-   "status": null,
-   "league": "North Staffs Junior Youth League"
-  },
-  {
-   "id": "30990376",
-   "type": "League",
-   "date": "2026-11-29",
-   "time": "09:00",
-   "competition": "Under 9",
-   "home": {
-    "id": "penkhull-rangers-u10-girls",
-    "name": "Penkhull Rangers U10 Girls"
-   },
-   "away": {
-    "id": "fusion-fc-u10-girls",
-    "name": "Fusion FC U10 Girls"
-   },
-   "venue": "BIRCHENWOOD PLAYING FIELDS #4 B",
-   "status": null,
-   "league": "North Staffs Junior Youth League"
-  },
-  {
-   "id": "30990332",
-   "type": "League",
-   "date": "2026-11-29",
-   "time": "10:10",
-   "competition": "Under 9",
-   "home": {
-    "id": "fusion-fc-u9",
-    "name": "Fusion FC U9"
-   },
-   "away": {
-    "id": "cheadle-s-m-u-youth-u9-white",
-    "name": "Cheadle S.M.U. Youth U9 White"
-   },
-   "venue": "DIMENSIONS LEISURE CENTRE",
-   "status": null,
-   "league": "North Staffs Junior Youth League"
-  },
-  {
-   "id": "30990333",
-   "type": "League",
-   "date": "2026-11-29",
-   "time": "10:10",
-   "competition": "Under 9",
-   "home": {
-    "id": "fusion-fc-u9-fusion-fc-black",
-    "name": "Fusion FC U9 Fusion FC Black"
-   },
-   "away": {
-    "id": "newcastle-town-juniors-u9-evolution",
-    "name": "Newcastle Town Juniors U9 Evolution"
-   },
-   "venue": "DIMENSIONS LEISURE CENTRE",
-   "status": null,
-   "league": "North Staffs Junior Youth League"
-  },
-  {
-   "id": "30990328",
-   "type": "League",
-   "date": "2026-11-29",
-   "time": "09:00",
-   "competition": "Under 10",
-   "home": {
-    "id": "fusion-fc-u10-green",
-    "name": "Fusion FC U10 Green"
-   },
-   "away": {
-    "id": "newcastle-strikers-u10-yellow",
-    "name": "Newcastle Strikers U10 Yellow"
-   },
-   "venue": "DIMENSIONS LEISURE CENTRE",
-   "status": null,
-   "league": "North Staffs Junior Youth League"
-  },
-  {
-   "id": "30990329",
-   "type": "League",
-   "date": "2026-11-29",
-   "time": "09:00",
-   "competition": "Under 10",
-   "home": {
-    "id": "fusion-fc-u10-pu-green",
-    "name": "Fusion FC U10 PU Green"
-   },
-   "away": {
-    "id": "fc33-united-u10-reds",
-    "name": "FC33 United U10 Reds"
-   },
-   "venue": "DIMENSIONS LEISURE CENTRE",
-   "status": null,
-   "league": "North Staffs Junior Youth League"
-  },
-  {
-   "id": "30990346",
-   "type": "League",
-   "date": "2026-11-29",
-   "time": "09:30",
-   "competition": "Under 10",
-   "home": {
-    "id": "leek-c-s-o-b-youth-u10-wolves",
-    "name": "Leek C.S.O.B Youth U10 Wolves"
-   },
-   "away": {
-    "id": "fusion-fc-u10-black",
-    "name": "Fusion FC U10 Black"
-   },
-   "venue": "WESTWOOD FIRST SCHOOL #3",
-   "status": null,
-   "league": "North Staffs Junior Youth League"
-  },
-  {
-   "id": "30990315",
-   "type": "League",
-   "date": "2026-11-29",
-   "time": "11:30",
-   "competition": "Under 10",
-   "home": {
-    "id": "city-of-stoke-girls-u11-girls",
-    "name": "City of Stoke Girls U11 Girls"
-   },
-   "away": {
-    "id": "fusion-fc-u10-silver",
-    "name": "Fusion FC U10 Silver"
-   },
-   "venue": "THE GORDON BANKS SPORTS CENTRE",
-   "status": null,
-   "league": "North Staffs Junior Youth League"
-  },
-  {
-   "id": "30990310",
-   "type": "League",
-   "date": "2026-11-29",
-   "time": "10:15",
-   "competition": "Under 11",
-   "home": {
-    "id": "cheadle-s-m-u-youth-u11-blue",
-    "name": "Cheadle S.M.U. Youth U11 Blue"
-   },
-   "away": {
-    "id": "fusion-fc-u11",
-    "name": "Fusion FC U11"
-   },
-   "venue": "MYACTIVE CHEADLE #3",
+   "venue": "THE WAMMY PLAYING FIELDS",
    "status": null,
    "league": "North Staffs Junior Youth League"
   },
@@ -5798,6 +5818,24 @@
    "league": "North Staffs Junior Youth League"
   },
   {
+   "id": "30990509",
+   "type": "League",
+   "date": "2026-12-06",
+   "time": "10:30",
+   "competition": "Under 9",
+   "home": {
+    "id": "stone-old-alleynians-juniors-u9-stars",
+    "name": "Stone Old Alleynians Juniors U9 Stars"
+   },
+   "away": {
+    "id": "fusion-fc-u9-fusion-fc-green",
+    "name": "Fusion FC U9 Fusion FC Green"
+   },
+   "venue": "ALLEYNES ACADEMY SPORTS CENTRE #5",
+   "status": null,
+   "league": "North Staffs Junior Youth League"
+  },
+  {
    "id": "30990465",
    "type": "League",
    "date": "2026-12-06",
@@ -5848,24 +5886,6 @@
     "name": "Pyramid U9 Falcons"
    },
    "venue": "DIMENSIONS LEISURE CENTRE",
-   "status": null,
-   "league": "North Staffs Junior Youth League"
-  },
-  {
-   "id": "30990509",
-   "type": "League",
-   "date": "2026-12-06",
-   "time": "17:00",
-   "competition": "Under 9",
-   "home": {
-    "id": "stone-old-alleynians-juniors-u9-stars",
-    "name": "Stone Old Alleynians Juniors U9 Stars"
-   },
-   "away": {
-    "id": "fusion-fc-u9-fusion-fc-green",
-    "name": "Fusion FC U9 Fusion FC Green"
-   },
-   "venue": "ALLEYNES ACADEMY SPORTS CENTRE #5",
    "status": null,
    "league": "North Staffs Junior Youth League"
   },
@@ -5938,6 +5958,24 @@
     "name": "Fusion FC U10 PU Green"
    },
    "venue": "KIDSGROVE ATHLETIC FC DEVELOPMENT CENTRE Pitch 4",
+   "status": null,
+   "league": "North Staffs Junior Youth League"
+  },
+  {
+   "id": "30990439",
+   "type": "League",
+   "date": "2026-12-06",
+   "time": "17:00",
+   "competition": "Under 11",
+   "home": {
+    "id": "d9-football-club-u10",
+    "name": "D9 Football Club U10"
+   },
+   "away": {
+    "id": "fusion-fc-u11",
+    "name": "Fusion FC U11"
+   },
+   "venue": "RED STREET COMMUNITY CENTRE",
    "status": null,
    "league": "North Staffs Junior Youth League"
   },
