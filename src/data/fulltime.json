@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-11-30T03:01:39.505Z",
+ "scrapedAt": "2026-11-30T20:44:20.559Z",
  "leagues": [
   {
    "name": "Staffordshire Junior Football League",
@@ -5147,7 +5147,7 @@
     "id": "fusion-fc-u10-fusion-fc-white",
     "name": "Fusion FC U10 Fusion FC White"
    },
-   "venue": "ROE LANE PLAYING FIELDS 3G Astro",
+   "venue": "ROE LANE PLAYING FIELDS PITCH 1",
    "status": null,
    "league": "Staffordshire Junior Football League"
   },
@@ -5212,14 +5212,14 @@
    "time": "09:00",
    "competition": "Under 8",
    "home": {
-    "id": "fusion-fc-u8-fusion-fc",
-    "name": "Fusion FC U8 Fusion FC"
-   },
-   "away": {
     "id": "dl-ballerz-u8-dl-ballerz-mavericks",
     "name": "DL BallerZ U8 DL BallerZ Mavericks"
    },
-   "venue": "DIMENSIONS LEISURE CENTRE",
+   "away": {
+    "id": "fusion-fc-u8-fusion-fc",
+    "name": "Fusion FC U8 Fusion FC"
+   },
+   "venue": "THE EXCEL ACADEMY",
    "status": null,
    "league": "Staffordshire Junior Football League"
   },
@@ -5890,10 +5890,28 @@
    "league": "North Staffs Junior Youth League"
   },
   {
+   "id": "30990472",
+   "type": "League",
+   "date": "2026-12-06",
+   "time": "09:30",
+   "competition": "Under 10",
+   "home": {
+    "id": "kidsgrove-athletic-youth-u10-blue-u9-pl",
+    "name": "Kidsgrove Athletic Youth U10 Blue (U9 Pl"
+   },
+   "away": {
+    "id": "fusion-fc-u10-pu-green",
+    "name": "Fusion FC U10 PU Green"
+   },
+   "venue": "KIDSGROVE ATHLETIC FC DEVELOPMENT CENTRE Pitch 4",
+   "status": null,
+   "league": "North Staffs Junior Youth League"
+  },
+  {
    "id": "30990402",
    "type": "League",
    "date": "2026-12-06",
-   "time": "17:00",
+   "time": "11:15",
    "competition": "Under 10",
    "home": {
     "id": "abbey-hulton-united-youth-u10",
@@ -5903,7 +5921,7 @@
     "id": "fusion-fc-u10-green",
     "name": "Fusion FC U10 Green"
    },
-   "venue": "THE HARDMAN CENTRE Pitch 1",
+   "venue": "THE HARDMAN CENTRE Pitch 2",
    "status": null,
    "league": "North Staffs Junior Youth League"
   },
@@ -5940,24 +5958,6 @@
     "name": "AFC Biddulph Lads and Dads Spitfires U10"
    },
    "venue": "DIMENSIONS LEISURE CENTRE",
-   "status": null,
-   "league": "North Staffs Junior Youth League"
-  },
-  {
-   "id": "30990472",
-   "type": "League",
-   "date": "2026-12-06",
-   "time": "17:00",
-   "competition": "Under 10",
-   "home": {
-    "id": "kidsgrove-athletic-youth-u10-blue-u9-pl",
-    "name": "Kidsgrove Athletic Youth U10 Blue (U9 Pl"
-   },
-   "away": {
-    "id": "fusion-fc-u10-pu-green",
-    "name": "Fusion FC U10 PU Green"
-   },
-   "venue": "KIDSGROVE ATHLETIC FC DEVELOPMENT CENTRE Pitch 4",
    "status": null,
    "league": "North Staffs Junior Youth League"
   },
