@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-11-30T20:44:20.559Z",
+ "scrapedAt": "2026-12-03T19:24:42.421Z",
  "leagues": [
   {
    "name": "Staffordshire Junior Football League",
@@ -30,7 +30,6 @@
   "Fusion FC U11",
   "Fusion FC U7 Fusion FC Black",
   "Fusion FC U7 Fusion FC Green",
-  "Fusion FC U7 Fusion FC U7 White",
   "Fusion FC U8 Black",
   "Fusion FC U8 Fusion FC",
   "Fusion FC U8 Fusion FC White",
@@ -41,6 +40,29 @@
   "Fusion FC U9 Fusion FC White"
  ],
  "results": [
+  {
+   "id": "31096785",
+   "type": "League",
+   "date": "2026-11-28",
+   "time": "10:35",
+   "competition": "Under 10",
+   "home": {
+    "id": "chesterton-a-f-c-juniors-u10-chesterton",
+    "name": "Chesterton A.F.C. Juniors U10 Chesterton"
+   },
+   "away": {
+    "id": "fusion-fc-u10-fusion-fc",
+    "name": "Fusion FC U10 Fusion FC"
+   },
+   "venue": null,
+   "status": "Postponed",
+   "hidden": false,
+   "homeScore": null,
+   "awayScore": null,
+   "penalties": null,
+   "afterExtraTime": false,
+   "league": "Staffordshire Junior Football League"
+  },
   {
    "id": "31096804",
    "type": "League",
@@ -5076,7 +5098,7 @@
     "name": "Fusion FC U10 Fusion FC"
    },
    "venue": "RED STREET COMMUNITY CENTRE",
-   "status": null,
+   "status": "Postponed",
    "league": "Staffordshire Junior Football League"
   },
   {
@@ -5728,42 +5750,6 @@
    "league": "North Staffs Junior Youth League"
   },
   {
-   "id": "31248755",
-   "type": "League",
-   "date": "2026-12-06",
-   "time": "00:00",
-   "competition": "Under 7",
-   "home": {
-    "id": "newcastle-wanderers-u7",
-    "name": "Newcastle Wanderers U7"
-   },
-   "away": {
-    "id": "fusion-fc-u7-fusion-fc-u7-white",
-    "name": "Fusion FC U7 Fusion FC U7 White"
-   },
-   "venue": "THE WAMMY PLAYING FIELDS",
-   "status": null,
-   "league": "North Staffs Junior Youth League"
-  },
-  {
-   "id": "30990417",
-   "type": "League",
-   "date": "2026-12-06",
-   "time": "17:00",
-   "competition": "Under 7",
-   "home": {
-    "id": "biddulph-town-fc-u7-rangers",
-    "name": "Biddulph Town FC U7 Rangers"
-   },
-   "away": {
-    "id": "fusion-fc-u7-fusion-fc-black",
-    "name": "Fusion FC U7 Fusion FC Black"
-   },
-   "venue": "KNYPERSLEY VICTORIA SPORTS CLUB #3",
-   "status": null,
-   "league": "North Staffs Junior Youth League"
-  },
-  {
    "id": "30990446",
    "type": "League",
    "date": "2026-12-06",
@@ -5782,10 +5768,28 @@
    "league": "North Staffs Junior Youth League"
   },
   {
-   "id": "30990457",
+   "id": "30990417",
    "type": "League",
    "date": "2026-12-06",
    "time": "17:00",
+   "competition": "Under 7",
+   "home": {
+    "id": "fusion-fc-u7-fusion-fc-black",
+    "name": "Fusion FC U7 Fusion FC Black"
+   },
+   "away": {
+    "id": "biddulph-town-fc-u7-rangers",
+    "name": "Biddulph Town FC U7 Rangers"
+   },
+   "venue": "ST LUKES C OF E ACADEMY",
+   "status": null,
+   "league": "North Staffs Junior Youth League"
+  },
+  {
+   "id": "30990457",
+   "type": "League",
+   "date": "2026-12-06",
+   "time": "10:00",
    "competition": "Under 8",
    "home": {
     "id": "fc-hanley-u8",
@@ -5795,7 +5799,7 @@
     "id": "fusion-fc-u8-green",
     "name": "Fusion FC U8 Green"
    },
-   "venue": "FC HANLEY ACADEMY #3",
+   "venue": "FC HANLEY ACADEMY FC Hanley Academy Pitch 3",
    "status": null,
    "league": "North Staffs Junior Youth League"
   },
@@ -5803,7 +5807,7 @@
    "id": "30990467",
    "type": "League",
    "date": "2026-12-06",
-   "time": "17:00",
+   "time": "10:10",
    "competition": "Under 8",
    "home": {
     "id": "fusion-fc-u8-black",
@@ -5812,6 +5816,60 @@
    "away": {
     "id": "pyramid-u8-pyramid-leopards",
     "name": "Pyramid U8 Pyramid Leopards"
+   },
+   "venue": "DIMENSIONS LEISURE CENTRE",
+   "status": null,
+   "league": "North Staffs Junior Youth League"
+  },
+  {
+   "id": "30990465",
+   "type": "League",
+   "date": "2026-12-06",
+   "time": "09:00",
+   "competition": "Under 9",
+   "home": {
+    "id": "fusion-fc-u10-girls",
+    "name": "Fusion FC U10 Girls"
+   },
+   "away": {
+    "id": "t-t-g-fc-u9-grey",
+    "name": "T T G FC U9 Grey"
+   },
+   "venue": "DIMENSIONS LEISURE CENTRE",
+   "status": null,
+   "league": "North Staffs Junior Youth League"
+  },
+  {
+   "id": "30990469",
+   "type": "League",
+   "date": "2026-12-06",
+   "time": "10:10",
+   "competition": "Under 9",
+   "home": {
+    "id": "fusion-fc-u9",
+    "name": "Fusion FC U9"
+   },
+   "away": {
+    "id": "newcastle-wanderers-u9-yellow",
+    "name": "Newcastle Wanderers U9 Yellow"
+   },
+   "venue": "DIMENSIONS LEISURE CENTRE",
+   "status": null,
+   "league": "North Staffs Junior Youth League"
+  },
+  {
+   "id": "30990470",
+   "type": "League",
+   "date": "2026-12-06",
+   "time": "10:10",
+   "competition": "Under 9",
+   "home": {
+    "id": "fusion-fc-u9-fusion-fc-black",
+    "name": "Fusion FC U9 Fusion FC Black"
+   },
+   "away": {
+    "id": "pyramid-u9-falcons",
+    "name": "Pyramid U9 Falcons"
    },
    "venue": "DIMENSIONS LEISURE CENTRE",
    "status": null,
@@ -5836,54 +5894,36 @@
    "league": "North Staffs Junior Youth League"
   },
   {
-   "id": "30990465",
+   "id": "30990464",
    "type": "League",
    "date": "2026-12-06",
-   "time": "17:00",
-   "competition": "Under 9",
+   "time": "09:00",
+   "competition": "Under 10",
    "home": {
-    "id": "fusion-fc-u10-girls",
-    "name": "Fusion FC U10 Girls"
+    "id": "fusion-fc-u10-black",
+    "name": "Fusion FC U10 Black"
    },
    "away": {
-    "id": "t-t-g-fc-u9-grey",
-    "name": "T T G FC U9 Grey"
+    "id": "hanley-town-u10",
+    "name": "Hanley Town U10"
    },
    "venue": "DIMENSIONS LEISURE CENTRE",
    "status": null,
    "league": "North Staffs Junior Youth League"
   },
   {
-   "id": "30990469",
+   "id": "30990466",
    "type": "League",
    "date": "2026-12-06",
-   "time": "17:00",
-   "competition": "Under 9",
+   "time": "09:00",
+   "competition": "Under 10",
    "home": {
-    "id": "fusion-fc-u9",
-    "name": "Fusion FC U9"
+    "id": "fusion-fc-u10-silver",
+    "name": "Fusion FC U10 Silver"
    },
    "away": {
-    "id": "newcastle-wanderers-u9-yellow",
-    "name": "Newcastle Wanderers U9 Yellow"
-   },
-   "venue": "DIMENSIONS LEISURE CENTRE",
-   "status": null,
-   "league": "North Staffs Junior Youth League"
-  },
-  {
-   "id": "30990470",
-   "type": "League",
-   "date": "2026-12-06",
-   "time": "17:00",
-   "competition": "Under 9",
-   "home": {
-    "id": "fusion-fc-u9-fusion-fc-black",
-    "name": "Fusion FC U9 Fusion FC Black"
-   },
-   "away": {
-    "id": "pyramid-u9-falcons",
-    "name": "Pyramid U9 Falcons"
+    "id": "afc-biddulph-lads-and-dads-spitfires-u10",
+    "name": "AFC Biddulph Lads and Dads Spitfires U10"
    },
    "venue": "DIMENSIONS LEISURE CENTRE",
    "status": null,
@@ -5922,42 +5962,6 @@
     "name": "Fusion FC U10 Green"
    },
    "venue": "THE HARDMAN CENTRE Pitch 2",
-   "status": null,
-   "league": "North Staffs Junior Youth League"
-  },
-  {
-   "id": "30990464",
-   "type": "League",
-   "date": "2026-12-06",
-   "time": "17:00",
-   "competition": "Under 10",
-   "home": {
-    "id": "fusion-fc-u10-black",
-    "name": "Fusion FC U10 Black"
-   },
-   "away": {
-    "id": "hanley-town-u10",
-    "name": "Hanley Town U10"
-   },
-   "venue": "DIMENSIONS LEISURE CENTRE",
-   "status": null,
-   "league": "North Staffs Junior Youth League"
-  },
-  {
-   "id": "30990466",
-   "type": "League",
-   "date": "2026-12-06",
-   "time": "17:00",
-   "competition": "Under 10",
-   "home": {
-    "id": "fusion-fc-u10-silver",
-    "name": "Fusion FC U10 Silver"
-   },
-   "away": {
-    "id": "afc-biddulph-lads-and-dads-spitfires-u10",
-    "name": "AFC Biddulph Lads and Dads Spitfires U10"
-   },
-   "venue": "DIMENSIONS LEISURE CENTRE",
    "status": null,
    "league": "North Staffs Junior Youth League"
   },
