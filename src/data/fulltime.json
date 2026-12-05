@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-05T00:46:31.242Z",
+ "scrapedAt": "2026-12-05T21:00:21.836Z",
  "leagues": [
   {
    "name": "Staffordshire Junior Football League",
@@ -41,6 +41,29 @@
  ],
  "results": [
   {
+   "id": "31096855",
+   "type": "League",
+   "date": "2026-12-05",
+   "time": "10:30",
+   "competition": "Under 10",
+   "home": {
+    "id": "porthill-park-u10",
+    "name": "Porthill Park U10"
+   },
+   "away": {
+    "id": "fusion-fc-u10-fusion-fc-pu-black",
+    "name": "Fusion FC U10 Fusion FC PU Black"
+   },
+   "venue": null,
+   "status": null,
+   "hidden": true,
+   "homeScore": null,
+   "awayScore": null,
+   "penalties": null,
+   "afterExtraTime": false,
+   "league": "Staffordshire Junior Football League"
+  },
+  {
    "id": "31101049",
    "type": "League",
    "date": "2026-12-05",
@@ -57,6 +80,121 @@
    "venue": null,
    "status": "Postponed",
    "hidden": false,
+   "homeScore": null,
+   "awayScore": null,
+   "penalties": null,
+   "afterExtraTime": false,
+   "league": "Staffordshire Junior Football League"
+  },
+  {
+   "id": "31096858",
+   "type": "League",
+   "date": "2026-12-05",
+   "time": "09:00",
+   "competition": "Under 10",
+   "home": {
+    "id": "fusion-fc-u10-fusion-fc-pu",
+    "name": "Fusion FC U10 Fusion FC PU"
+   },
+   "away": {
+    "id": "dl-ballerz-u10-dl-ballerz-vipers",
+    "name": "DL BallerZ U10 DL BallerZ Vipers"
+   },
+   "venue": null,
+   "status": null,
+   "hidden": true,
+   "homeScore": null,
+   "awayScore": null,
+   "penalties": null,
+   "afterExtraTime": false,
+   "league": "Staffordshire Junior Football League"
+  },
+  {
+   "id": "31096874",
+   "type": "League",
+   "date": "2026-12-05",
+   "time": "09:00",
+   "competition": "Under 10",
+   "home": {
+    "id": "newcastle-town-juniors-u10",
+    "name": "Newcastle Town Juniors U10"
+   },
+   "away": {
+    "id": "fusion-fc-u10-fusion-fc-white",
+    "name": "Fusion FC U10 Fusion FC White"
+   },
+   "venue": null,
+   "status": null,
+   "hidden": true,
+   "homeScore": null,
+   "awayScore": null,
+   "penalties": null,
+   "afterExtraTime": false,
+   "league": "Staffordshire Junior Football League"
+  },
+  {
+   "id": "31096864",
+   "type": "League",
+   "date": "2026-12-05",
+   "time": "09:00",
+   "competition": "Under 9",
+   "home": {
+    "id": "fusion-fc-u9-fusion-fc-white",
+    "name": "Fusion FC U9 Fusion FC White"
+   },
+   "away": {
+    "id": "d9-football-club-u9-d9-fc",
+    "name": "D9 Football Club U9 D9 FC"
+   },
+   "venue": null,
+   "status": null,
+   "hidden": true,
+   "homeScore": null,
+   "awayScore": null,
+   "penalties": null,
+   "afterExtraTime": false,
+   "league": "Staffordshire Junior Football League"
+  },
+  {
+   "id": "31096824",
+   "type": "League",
+   "date": "2026-12-05",
+   "time": "10:35",
+   "competition": "Under 8",
+   "home": {
+    "id": "d9-football-club-u8-d9",
+    "name": "D9 Football Club U8 D9"
+   },
+   "away": {
+    "id": "fusion-fc-u8-fusion-fc-white",
+    "name": "Fusion FC U8 Fusion FC White"
+   },
+   "venue": null,
+   "status": null,
+   "hidden": true,
+   "homeScore": null,
+   "awayScore": null,
+   "penalties": null,
+   "afterExtraTime": false,
+   "league": "Staffordshire Junior Football League"
+  },
+  {
+   "id": "31096840",
+   "type": "League",
+   "date": "2026-12-05",
+   "time": "09:00",
+   "competition": "Under 8",
+   "home": {
+    "id": "dl-ballerz-u8-dl-ballerz-mavericks",
+    "name": "DL BallerZ U8 DL BallerZ Mavericks"
+   },
+   "away": {
+    "id": "fusion-fc-u8-fusion-fc",
+    "name": "Fusion FC U8 Fusion FC"
+   },
+   "venue": null,
+   "status": null,
+   "hidden": true,
    "homeScore": null,
    "awayScore": null,
    "penalties": null,
@@ -5161,42 +5299,6 @@
    "league": "Staffordshire Junior Football League"
   },
   {
-   "id": "31096858",
-   "type": "League",
-   "date": "2026-12-05",
-   "time": "09:00",
-   "competition": "Under 10",
-   "home": {
-    "id": "fusion-fc-u10-fusion-fc-pu",
-    "name": "Fusion FC U10 Fusion FC PU"
-   },
-   "away": {
-    "id": "dl-ballerz-u10-dl-ballerz-vipers",
-    "name": "DL BallerZ U10 DL BallerZ Vipers"
-   },
-   "venue": "DIMENSIONS LEISURE CENTRE",
-   "status": null,
-   "league": "Staffordshire Junior Football League"
-  },
-  {
-   "id": "31096874",
-   "type": "League",
-   "date": "2026-12-05",
-   "time": "09:00",
-   "competition": "Under 10",
-   "home": {
-    "id": "newcastle-town-juniors-u10",
-    "name": "Newcastle Town Juniors U10"
-   },
-   "away": {
-    "id": "fusion-fc-u10-fusion-fc-white",
-    "name": "Fusion FC U10 Fusion FC White"
-   },
-   "venue": "ROE LANE PLAYING FIELDS PITCH 1",
-   "status": null,
-   "league": "Staffordshire Junior Football League"
-  },
-  {
    "id": "31101049",
    "type": "League",
    "date": "2026-12-05",
@@ -5212,78 +5314,6 @@
    },
    "venue": "CO-OP ACADEMY FLORENCE MACWILLIAMS",
    "status": "Postponed",
-   "league": "Staffordshire Junior Football League"
-  },
-  {
-   "id": "31096855",
-   "type": "League",
-   "date": "2026-12-05",
-   "time": "10:30",
-   "competition": "Under 10",
-   "home": {
-    "id": "porthill-park-u10",
-    "name": "Porthill Park U10"
-   },
-   "away": {
-    "id": "fusion-fc-u10-fusion-fc-pu-black",
-    "name": "Fusion FC U10 Fusion FC PU Black"
-   },
-   "venue": "THE ORME ACADEMY",
-   "status": null,
-   "league": "Staffordshire Junior Football League"
-  },
-  {
-   "id": "31096864",
-   "type": "League",
-   "date": "2026-12-05",
-   "time": "09:00",
-   "competition": "Under 9",
-   "home": {
-    "id": "fusion-fc-u9-fusion-fc-white",
-    "name": "Fusion FC U9 Fusion FC White"
-   },
-   "away": {
-    "id": "d9-football-club-u9-d9-fc",
-    "name": "D9 Football Club U9 D9 FC"
-   },
-   "venue": "DIMENSIONS LEISURE CENTRE",
-   "status": null,
-   "league": "Staffordshire Junior Football League"
-  },
-  {
-   "id": "31096840",
-   "type": "League",
-   "date": "2026-12-05",
-   "time": "09:00",
-   "competition": "Under 8",
-   "home": {
-    "id": "dl-ballerz-u8-dl-ballerz-mavericks",
-    "name": "DL BallerZ U8 DL BallerZ Mavericks"
-   },
-   "away": {
-    "id": "fusion-fc-u8-fusion-fc",
-    "name": "Fusion FC U8 Fusion FC"
-   },
-   "venue": "THE EXCEL ACADEMY",
-   "status": null,
-   "league": "Staffordshire Junior Football League"
-  },
-  {
-   "id": "31096824",
-   "type": "League",
-   "date": "2026-12-05",
-   "time": "10:35",
-   "competition": "Under 8",
-   "home": {
-    "id": "d9-football-club-u8-d9",
-    "name": "D9 Football Club U8 D9"
-   },
-   "away": {
-    "id": "fusion-fc-u8-fusion-fc-white",
-    "name": "Fusion FC U8 Fusion FC White"
-   },
-   "venue": "BLYTHE BRIDGE HIGH SCHOOL AND SIXTH FORM",
-   "status": null,
    "league": "Staffordshire Junior Football League"
   },
   {
