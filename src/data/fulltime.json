@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-03T19:24:42.421Z",
+ "scrapedAt": "2026-12-05T00:46:31.242Z",
  "leagues": [
   {
    "name": "Staffordshire Junior Football League",
@@ -40,6 +40,29 @@
   "Fusion FC U9 Fusion FC White"
  ],
  "results": [
+  {
+   "id": "31101049",
+   "type": "League",
+   "date": "2026-12-05",
+   "time": "10:00",
+   "competition": "Under 10",
+   "home": {
+    "id": "nmh-fc-u10-ferdinand-collective-nmh-blac",
+    "name": "NMH FC U10 Ferdinand Collective NMH Blac"
+   },
+   "away": {
+    "id": "fusion-fc-u10-fusion-fc-gold",
+    "name": "Fusion FC U10 Fusion FC Gold"
+   },
+   "venue": null,
+   "status": "Postponed",
+   "hidden": false,
+   "homeScore": null,
+   "awayScore": null,
+   "penalties": null,
+   "afterExtraTime": false,
+   "league": "Staffordshire Junior Football League"
+  },
   {
    "id": "31096785",
    "type": "League",
@@ -5264,6 +5287,24 @@
    "league": "Staffordshire Junior Football League"
   },
   {
+   "id": "31096892",
+   "type": "League",
+   "date": "2026-12-12",
+   "time": "09:00",
+   "competition": "Under 10",
+   "home": {
+    "id": "dna-football-club-roma",
+    "name": "DNA Football Club Roma"
+   },
+   "away": {
+    "id": "fusion-fc-u10-fusion-fc",
+    "name": "Fusion FC U10 Fusion FC"
+   },
+   "venue": "THE DISCOVERY ACADEMY",
+   "status": null,
+   "league": "Staffordshire Junior Football League"
+  },
+  {
    "id": "31096910",
    "type": "League",
    "date": "2026-12-12",
@@ -5278,7 +5319,7 @@
     "name": "Chesterton A.F.C. Juniors U10 Chesterton"
    },
    "venue": "DIMENSIONS LEISURE CENTRE",
-   "status": null,
+   "status": "Postponed Match Notes: Fusion request",
    "league": "Staffordshire Junior Football League"
   },
   {
@@ -5336,24 +5377,6 @@
    "league": "Staffordshire Junior Football League"
   },
   {
-   "id": "31096892",
-   "type": "League",
-   "date": "2026-12-12",
-   "time": "10:35",
-   "competition": "Under 10",
-   "home": {
-    "id": "dna-football-club-roma",
-    "name": "DNA Football Club Roma"
-   },
-   "away": {
-    "id": "fusion-fc-u10-fusion-fc",
-    "name": "Fusion FC U10 Fusion FC"
-   },
-   "venue": "THE DISCOVERY ACADEMY",
-   "status": null,
-   "league": "Staffordshire Junior Football League"
-  },
-  {
    "id": "31096916",
    "type": "League",
    "date": "2026-12-12",
@@ -5372,6 +5395,24 @@
    "league": "Staffordshire Junior Football League"
   },
   {
+   "id": "31096877",
+   "type": "League",
+   "date": "2026-12-12",
+   "time": "09:00",
+   "competition": "Under 8",
+   "home": {
+    "id": "dna-football-club-monaco",
+    "name": "DNA Football Club Monaco"
+   },
+   "away": {
+    "id": "fusion-fc-u8-fusion-fc",
+    "name": "Fusion FC U8 Fusion FC"
+   },
+   "venue": "ALSAGER LEISURE CENTRE",
+   "status": null,
+   "league": "Staffordshire Junior Football League"
+  },
+  {
    "id": "31096895",
    "type": "League",
    "date": "2026-12-12",
@@ -5386,24 +5427,6 @@
     "name": "Pro Level U8 Black"
    },
    "venue": "DIMENSIONS LEISURE CENTRE",
-   "status": null,
-   "league": "Staffordshire Junior Football League"
-  },
-  {
-   "id": "31096877",
-   "type": "League",
-   "date": "2026-12-12",
-   "time": "10:35",
-   "competition": "Under 8",
-   "home": {
-    "id": "dna-football-club-monaco",
-    "name": "DNA Football Club Monaco"
-   },
-   "away": {
-    "id": "fusion-fc-u8-fusion-fc",
-    "name": "Fusion FC U8 Fusion FC"
-   },
-   "venue": "ALSAGER LEISURE CENTRE",
    "status": null,
    "league": "Staffordshire Junior Football League"
   },
