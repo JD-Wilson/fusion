@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-05T21:00:21.836Z",
+ "scrapedAt": "2026-12-06T21:00:27.944Z",
  "leagues": [
   {
    "name": "Staffordshire Junior Football League",
@@ -2155,6 +2155,236 @@
    "penalties": null,
    "afterExtraTime": false,
    "league": "Staffordshire Junior Football League"
+  },
+  {
+   "id": "30990467",
+   "type": "League",
+   "date": "2026-12-06",
+   "time": "10:10",
+   "competition": "Under 8",
+   "home": {
+    "id": "fusion-fc-u8-black",
+    "name": "Fusion FC U8 Black"
+   },
+   "away": {
+    "id": "pyramid-u8-pyramid-leopards",
+    "name": "Pyramid U8 Pyramid Leopards"
+   },
+   "venue": null,
+   "status": null,
+   "hidden": true,
+   "homeScore": null,
+   "awayScore": null,
+   "penalties": null,
+   "afterExtraTime": false,
+   "league": "North Staffs Junior Youth League"
+  },
+  {
+   "id": "30990457",
+   "type": "League",
+   "date": "2026-12-06",
+   "time": "10:00",
+   "competition": "Under 8",
+   "home": {
+    "id": "fc-hanley-u8",
+    "name": "FC Hanley U8"
+   },
+   "away": {
+    "id": "fusion-fc-u8-green",
+    "name": "Fusion FC U8 Green"
+   },
+   "venue": null,
+   "status": null,
+   "hidden": true,
+   "homeScore": null,
+   "awayScore": null,
+   "penalties": null,
+   "afterExtraTime": false,
+   "league": "North Staffs Junior Youth League"
+  },
+  {
+   "id": "30990509",
+   "type": "League",
+   "date": "2026-12-06",
+   "time": "10:30",
+   "competition": "Under 9",
+   "home": {
+    "id": "stone-old-alleynians-juniors-u9-stars",
+    "name": "Stone Old Alleynians Juniors U9 Stars"
+   },
+   "away": {
+    "id": "fusion-fc-u9-fusion-fc-green",
+    "name": "Fusion FC U9 Fusion FC Green"
+   },
+   "venue": null,
+   "status": null,
+   "hidden": true,
+   "homeScore": null,
+   "awayScore": null,
+   "penalties": null,
+   "afterExtraTime": false,
+   "league": "North Staffs Junior Youth League"
+  },
+  {
+   "id": "30990469",
+   "type": "League",
+   "date": "2026-12-06",
+   "time": "10:10",
+   "competition": "Under 9",
+   "home": {
+    "id": "fusion-fc-u9",
+    "name": "Fusion FC U9"
+   },
+   "away": {
+    "id": "newcastle-wanderers-u9-yellow",
+    "name": "Newcastle Wanderers U9 Yellow"
+   },
+   "venue": null,
+   "status": null,
+   "hidden": true,
+   "homeScore": null,
+   "awayScore": null,
+   "penalties": null,
+   "afterExtraTime": false,
+   "league": "North Staffs Junior Youth League"
+  },
+  {
+   "id": "30990465",
+   "type": "League",
+   "date": "2026-12-06",
+   "time": "09:00",
+   "competition": "Under 9",
+   "home": {
+    "id": "fusion-fc-u10-girls",
+    "name": "Fusion FC U10 Girls"
+   },
+   "away": {
+    "id": "t-t-g-fc-u9-grey",
+    "name": "T T G FC U9 Grey"
+   },
+   "venue": null,
+   "status": null,
+   "hidden": true,
+   "homeScore": null,
+   "awayScore": null,
+   "penalties": null,
+   "afterExtraTime": false,
+   "league": "North Staffs Junior Youth League"
+  },
+  {
+   "id": "30990402",
+   "type": "League",
+   "date": "2026-12-06",
+   "time": "11:15",
+   "competition": "Under 10",
+   "home": {
+    "id": "abbey-hulton-united-youth-u10",
+    "name": "Abbey Hulton United Youth U10"
+   },
+   "away": {
+    "id": "fusion-fc-u10-green",
+    "name": "Fusion FC U10 Green"
+   },
+   "venue": null,
+   "status": null,
+   "hidden": true,
+   "homeScore": null,
+   "awayScore": null,
+   "penalties": null,
+   "afterExtraTime": false,
+   "league": "North Staffs Junior Youth League"
+  },
+  {
+   "id": "30990472",
+   "type": "League",
+   "date": "2026-12-06",
+   "time": "09:30",
+   "competition": "Under 10",
+   "home": {
+    "id": "kidsgrove-athletic-youth-u10-blue-u9-pl",
+    "name": "Kidsgrove Athletic Youth U10 Blue (U9 Pl"
+   },
+   "away": {
+    "id": "fusion-fc-u10-pu-green",
+    "name": "Fusion FC U10 PU Green"
+   },
+   "venue": null,
+   "status": null,
+   "hidden": true,
+   "homeScore": null,
+   "awayScore": null,
+   "penalties": null,
+   "afterExtraTime": false,
+   "league": "North Staffs Junior Youth League"
+  },
+  {
+   "id": "30990464",
+   "type": "League",
+   "date": "2026-12-06",
+   "time": "09:00",
+   "competition": "Under 10",
+   "home": {
+    "id": "fusion-fc-u10-black",
+    "name": "Fusion FC U10 Black"
+   },
+   "away": {
+    "id": "hanley-town-u10",
+    "name": "Hanley Town U10"
+   },
+   "venue": null,
+   "status": null,
+   "hidden": true,
+   "homeScore": null,
+   "awayScore": null,
+   "penalties": null,
+   "afterExtraTime": false,
+   "league": "North Staffs Junior Youth League"
+  },
+  {
+   "id": "30990466",
+   "type": "League",
+   "date": "2026-12-06",
+   "time": "09:00",
+   "competition": "Under 10",
+   "home": {
+    "id": "fusion-fc-u10-silver",
+    "name": "Fusion FC U10 Silver"
+   },
+   "away": {
+    "id": "afc-biddulph-lads-and-dads-spitfires-u10",
+    "name": "AFC Biddulph Lads and Dads Spitfires U10"
+   },
+   "venue": null,
+   "status": null,
+   "hidden": true,
+   "homeScore": null,
+   "awayScore": null,
+   "penalties": null,
+   "afterExtraTime": false,
+   "league": "North Staffs Junior Youth League"
+  },
+  {
+   "id": "30990439",
+   "type": "League",
+   "date": "2026-12-06",
+   "time": "17:00",
+   "competition": "Under 11",
+   "home": {
+    "id": "d9-football-club-u10",
+    "name": "D9 Football Club U10"
+   },
+   "away": {
+    "id": "fusion-fc-u11",
+    "name": "Fusion FC U11"
+   },
+   "venue": null,
+   "status": null,
+   "hidden": true,
+   "homeScore": null,
+   "awayScore": null,
+   "penalties": null,
+   "afterExtraTime": false,
+   "league": "North Staffs Junior Youth League"
   },
   {
    "id": "30990318",
@@ -5839,78 +6069,6 @@
    "league": "North Staffs Junior Youth League"
   },
   {
-   "id": "30990457",
-   "type": "League",
-   "date": "2026-12-06",
-   "time": "10:00",
-   "competition": "Under 8",
-   "home": {
-    "id": "fc-hanley-u8",
-    "name": "FC Hanley U8"
-   },
-   "away": {
-    "id": "fusion-fc-u8-green",
-    "name": "Fusion FC U8 Green"
-   },
-   "venue": "FC HANLEY ACADEMY FC Hanley Academy Pitch 3",
-   "status": null,
-   "league": "North Staffs Junior Youth League"
-  },
-  {
-   "id": "30990467",
-   "type": "League",
-   "date": "2026-12-06",
-   "time": "10:10",
-   "competition": "Under 8",
-   "home": {
-    "id": "fusion-fc-u8-black",
-    "name": "Fusion FC U8 Black"
-   },
-   "away": {
-    "id": "pyramid-u8-pyramid-leopards",
-    "name": "Pyramid U8 Pyramid Leopards"
-   },
-   "venue": "DIMENSIONS LEISURE CENTRE",
-   "status": null,
-   "league": "North Staffs Junior Youth League"
-  },
-  {
-   "id": "30990465",
-   "type": "League",
-   "date": "2026-12-06",
-   "time": "09:00",
-   "competition": "Under 9",
-   "home": {
-    "id": "fusion-fc-u10-girls",
-    "name": "Fusion FC U10 Girls"
-   },
-   "away": {
-    "id": "t-t-g-fc-u9-grey",
-    "name": "T T G FC U9 Grey"
-   },
-   "venue": "DIMENSIONS LEISURE CENTRE",
-   "status": null,
-   "league": "North Staffs Junior Youth League"
-  },
-  {
-   "id": "30990469",
-   "type": "League",
-   "date": "2026-12-06",
-   "time": "10:10",
-   "competition": "Under 9",
-   "home": {
-    "id": "fusion-fc-u9",
-    "name": "Fusion FC U9"
-   },
-   "away": {
-    "id": "newcastle-wanderers-u9-yellow",
-    "name": "Newcastle Wanderers U9 Yellow"
-   },
-   "venue": "DIMENSIONS LEISURE CENTRE",
-   "status": null,
-   "league": "North Staffs Junior Youth League"
-  },
-  {
    "id": "30990470",
    "type": "League",
    "date": "2026-12-06",
@@ -5925,114 +6083,6 @@
     "name": "Pyramid U9 Falcons"
    },
    "venue": "DIMENSIONS LEISURE CENTRE",
-   "status": null,
-   "league": "North Staffs Junior Youth League"
-  },
-  {
-   "id": "30990509",
-   "type": "League",
-   "date": "2026-12-06",
-   "time": "10:30",
-   "competition": "Under 9",
-   "home": {
-    "id": "stone-old-alleynians-juniors-u9-stars",
-    "name": "Stone Old Alleynians Juniors U9 Stars"
-   },
-   "away": {
-    "id": "fusion-fc-u9-fusion-fc-green",
-    "name": "Fusion FC U9 Fusion FC Green"
-   },
-   "venue": "ALLEYNES ACADEMY SPORTS CENTRE #5",
-   "status": null,
-   "league": "North Staffs Junior Youth League"
-  },
-  {
-   "id": "30990464",
-   "type": "League",
-   "date": "2026-12-06",
-   "time": "09:00",
-   "competition": "Under 10",
-   "home": {
-    "id": "fusion-fc-u10-black",
-    "name": "Fusion FC U10 Black"
-   },
-   "away": {
-    "id": "hanley-town-u10",
-    "name": "Hanley Town U10"
-   },
-   "venue": "DIMENSIONS LEISURE CENTRE",
-   "status": null,
-   "league": "North Staffs Junior Youth League"
-  },
-  {
-   "id": "30990466",
-   "type": "League",
-   "date": "2026-12-06",
-   "time": "09:00",
-   "competition": "Under 10",
-   "home": {
-    "id": "fusion-fc-u10-silver",
-    "name": "Fusion FC U10 Silver"
-   },
-   "away": {
-    "id": "afc-biddulph-lads-and-dads-spitfires-u10",
-    "name": "AFC Biddulph Lads and Dads Spitfires U10"
-   },
-   "venue": "DIMENSIONS LEISURE CENTRE",
-   "status": null,
-   "league": "North Staffs Junior Youth League"
-  },
-  {
-   "id": "30990472",
-   "type": "League",
-   "date": "2026-12-06",
-   "time": "09:30",
-   "competition": "Under 10",
-   "home": {
-    "id": "kidsgrove-athletic-youth-u10-blue-u9-pl",
-    "name": "Kidsgrove Athletic Youth U10 Blue (U9 Pl"
-   },
-   "away": {
-    "id": "fusion-fc-u10-pu-green",
-    "name": "Fusion FC U10 PU Green"
-   },
-   "venue": "KIDSGROVE ATHLETIC FC DEVELOPMENT CENTRE Pitch 4",
-   "status": null,
-   "league": "North Staffs Junior Youth League"
-  },
-  {
-   "id": "30990402",
-   "type": "League",
-   "date": "2026-12-06",
-   "time": "11:15",
-   "competition": "Under 10",
-   "home": {
-    "id": "abbey-hulton-united-youth-u10",
-    "name": "Abbey Hulton United Youth U10"
-   },
-   "away": {
-    "id": "fusion-fc-u10-green",
-    "name": "Fusion FC U10 Green"
-   },
-   "venue": "THE HARDMAN CENTRE Pitch 2",
-   "status": null,
-   "league": "North Staffs Junior Youth League"
-  },
-  {
-   "id": "30990439",
-   "type": "League",
-   "date": "2026-12-06",
-   "time": "17:00",
-   "competition": "Under 11",
-   "home": {
-    "id": "d9-football-club-u10",
-    "name": "D9 Football Club U10"
-   },
-   "away": {
-    "id": "fusion-fc-u11",
-    "name": "Fusion FC U11"
-   },
-   "venue": "BLYTHE BRIDGE HIGH SCHOOL AND SIXTH FORM",
    "status": null,
    "league": "North Staffs Junior Youth League"
   },
