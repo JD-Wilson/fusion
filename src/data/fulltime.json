@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-06T21:00:27.944Z",
+ "scrapedAt": "2026-12-07T21:20:33.819Z",
  "leagues": [
   {
    "name": "Staffordshire Junior Football League",
@@ -80,6 +80,29 @@
    "venue": null,
    "status": "Postponed",
    "hidden": false,
+   "homeScore": null,
+   "awayScore": null,
+   "penalties": null,
+   "afterExtraTime": false,
+   "league": "Staffordshire Junior Football League"
+  },
+  {
+   "id": "31096857",
+   "type": "League",
+   "date": "2026-12-05",
+   "time": "09:00",
+   "competition": "Under 10",
+   "home": {
+    "id": "fusion-fc-u10-fusion-fc",
+    "name": "Fusion FC U10 Fusion FC"
+   },
+   "away": {
+    "id": "stone-old-alleynians-juniors-u10-blacks",
+    "name": "Stone Old Alleynians Juniors U10 Blacks"
+   },
+   "venue": null,
+   "status": null,
+   "hidden": true,
    "homeScore": null,
    "awayScore": null,
    "penalties": null,
@@ -2238,6 +2261,29 @@
    "away": {
     "id": "newcastle-wanderers-u9-yellow",
     "name": "Newcastle Wanderers U9 Yellow"
+   },
+   "venue": null,
+   "status": null,
+   "hidden": true,
+   "homeScore": null,
+   "awayScore": null,
+   "penalties": null,
+   "afterExtraTime": false,
+   "league": "North Staffs Junior Youth League"
+  },
+  {
+   "id": "30990470",
+   "type": "League",
+   "date": "2026-12-06",
+   "time": "10:10",
+   "competition": "Under 9",
+   "home": {
+    "id": "fusion-fc-u9-fusion-fc-black",
+    "name": "Fusion FC U9 Fusion FC Black"
+   },
+   "away": {
+    "id": "pyramid-u9-falcons",
+    "name": "Pyramid U9 Falcons"
    },
    "venue": null,
    "status": null,
@@ -5511,24 +5557,6 @@
    "league": "Staffordshire Junior Football League"
   },
   {
-   "id": "31096857",
-   "type": "League",
-   "date": "2026-12-05",
-   "time": "09:00",
-   "competition": "Under 10",
-   "home": {
-    "id": "fusion-fc-u10-fusion-fc",
-    "name": "Fusion FC U10 Fusion FC"
-   },
-   "away": {
-    "id": "stone-old-alleynians-juniors-u10-blacks",
-    "name": "Stone Old Alleynians Juniors U10 Blacks"
-   },
-   "venue": "DIMENSIONS LEISURE CENTRE",
-   "status": null,
-   "league": "Staffordshire Junior Football League"
-  },
-  {
    "id": "31101049",
    "type": "League",
    "date": "2026-12-05",
@@ -5632,7 +5660,7 @@
     "id": "fusion-fc-u10-fusion-fc-gold",
     "name": "Fusion FC U10 Fusion FC Gold"
    },
-   "venue": "ALLEYNES ACADEMY SPORTS CENTRE #1",
+   "venue": "THE CROSSING COMMUNITY CENTRE",
    "status": null,
    "league": "Staffordshire Junior Football League"
   },
@@ -6069,24 +6097,6 @@
    "league": "North Staffs Junior Youth League"
   },
   {
-   "id": "30990470",
-   "type": "League",
-   "date": "2026-12-06",
-   "time": "10:10",
-   "competition": "Under 9",
-   "home": {
-    "id": "fusion-fc-u9-fusion-fc-black",
-    "name": "Fusion FC U9 Fusion FC Black"
-   },
-   "away": {
-    "id": "pyramid-u9-falcons",
-    "name": "Pyramid U9 Falcons"
-   },
-   "venue": "DIMENSIONS LEISURE CENTRE",
-   "status": null,
-   "league": "North Staffs Junior Youth League"
-  },
-  {
    "id": "30990579",
    "type": "League",
    "date": "2026-12-13",
@@ -6105,6 +6115,24 @@
    "league": "North Staffs Junior Youth League"
   },
   {
+   "id": "30990640",
+   "type": "League",
+   "date": "2026-12-13",
+   "time": "10:00",
+   "competition": "Under 8",
+   "home": {
+    "id": "x-cel-u8-x-cel-scorpions",
+    "name": "X-CEL U8 X-CEL Scorpions"
+   },
+   "away": {
+    "id": "fusion-fc-u8-black",
+    "name": "Fusion FC U8 Black"
+   },
+   "venue": "BIRCHALL PLAYING FIELDS Pitch 7",
+   "status": null,
+   "league": "North Staffs Junior Youth League"
+  },
+  {
    "id": "30990580",
    "type": "League",
    "date": "2026-12-13",
@@ -6119,24 +6147,6 @@
     "name": "Kidsgrove Athletic Youth U8"
    },
    "venue": "DIMENSIONS LEISURE CENTRE",
-   "status": null,
-   "league": "North Staffs Junior Youth League"
-  },
-  {
-   "id": "30990640",
-   "type": "League",
-   "date": "2026-12-13",
-   "time": "17:00",
-   "competition": "Under 8",
-   "home": {
-    "id": "x-cel-u8-x-cel-scorpions",
-    "name": "X-CEL U8 X-CEL Scorpions"
-   },
-   "away": {
-    "id": "fusion-fc-u8-black",
-    "name": "Fusion FC U8 Black"
-   },
-   "venue": "BIRCHALL PLAYING FIELDS Pitch 7",
    "status": null,
    "league": "North Staffs Junior Youth League"
   },
@@ -6198,7 +6208,7 @@
    "id": "30990570",
    "type": "League",
    "date": "2026-12-13",
-   "time": "09:00",
+   "time": "13:00",
    "competition": "Under 10",
    "home": {
     "id": "florence-fc-u10-black",
