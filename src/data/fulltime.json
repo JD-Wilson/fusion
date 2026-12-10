@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-07T21:20:33.819Z",
+ "scrapedAt": "2026-12-10T07:28:22.625Z",
  "leagues": [
   {
    "name": "Staffordshire Junior Football League",
@@ -6100,7 +6100,7 @@
    "id": "30990579",
    "type": "League",
    "date": "2026-12-13",
-   "time": "17:00",
+   "time": "09:30",
    "competition": "Under 7",
    "home": {
     "id": "fusion-fc-u7-fusion-fc-green",
@@ -6136,7 +6136,7 @@
    "id": "30990580",
    "type": "League",
    "date": "2026-12-13",
-   "time": "17:00",
+   "time": "10:10",
    "competition": "Under 8",
    "home": {
     "id": "fusion-fc-u8-green",
@@ -6151,10 +6151,28 @@
    "league": "North Staffs Junior Youth League"
   },
   {
+   "id": "30990637",
+   "type": "League",
+   "date": "2026-12-13",
+   "time": "10:10",
+   "competition": "Under 9",
+   "home": {
+    "id": "fusion-fc-u9",
+    "name": "Fusion FC U9"
+   },
+   "away": {
+    "id": "unity-fc-u9",
+    "name": "Unity FC U9"
+   },
+   "venue": "DIMENSIONS LEISURE CENTRE",
+   "status": null,
+   "league": "North Staffs Junior Youth League"
+  },
+  {
    "id": "30990581",
    "type": "League",
    "date": "2026-12-13",
-   "time": "17:00",
+   "time": "10:10",
    "competition": "Under 9",
    "home": {
     "id": "fusion-fc-u9-fusion-fc-black",
@@ -6172,7 +6190,7 @@
    "id": "30990603",
    "type": "League",
    "date": "2026-12-13",
-   "time": "17:00",
+   "time": "12:00",
    "competition": "Under 9",
    "home": {
     "id": "newcastle-strikers-u9",
@@ -6187,20 +6205,56 @@
    "league": "North Staffs Junior Youth League"
   },
   {
-   "id": "30990637",
+   "id": "30990575",
    "type": "League",
    "date": "2026-12-13",
-   "time": "17:00",
-   "competition": "Under 9",
+   "time": "09:00",
+   "competition": "Under 10",
    "home": {
-    "id": "unity-fc-u9",
-    "name": "Unity FC U9"
+    "id": "fusion-fc-u10-black",
+    "name": "Fusion FC U10 Black"
    },
    "away": {
-    "id": "fusion-fc-u9",
-    "name": "Fusion FC U9"
+    "id": "vale-juniors-congleton-u10",
+    "name": "Vale Juniors Congleton U10"
    },
-   "venue": "CO-OP ACADEMY STOKE-ON-TRENT",
+   "venue": "DIMENSIONS LEISURE CENTRE",
+   "status": null,
+   "league": "North Staffs Junior Youth League"
+  },
+  {
+   "id": "30990577",
+   "type": "League",
+   "date": "2026-12-13",
+   "time": "09:00",
+   "competition": "Under 10",
+   "home": {
+    "id": "fusion-fc-u10-pu-green",
+    "name": "Fusion FC U10 PU Green"
+   },
+   "away": {
+    "id": "x-cel-u10-x-cel-vipers",
+    "name": "X-CEL U10 X-CEL Vipers"
+   },
+   "venue": "DIMENSIONS LEISURE CENTRE",
+   "status": null,
+   "league": "North Staffs Junior Youth League"
+  },
+  {
+   "id": "30990576",
+   "type": "League",
+   "date": "2026-12-13",
+   "time": "12:00",
+   "competition": "Under 10",
+   "home": {
+    "id": "chatterley-vics-fc-u10-s",
+    "name": "Chatterley Vics FC U10 's"
+   },
+   "away": {
+    "id": "fusion-fc-u10-green",
+    "name": "Fusion FC U10 Green"
+   },
+   "venue": "THE KING'S CE ACADEMY",
    "status": null,
    "league": "North Staffs Junior Youth League"
   },
@@ -6223,64 +6277,10 @@
    "league": "North Staffs Junior Youth League"
   },
   {
-   "id": "30990575",
-   "type": "League",
-   "date": "2026-12-13",
-   "time": "17:00",
-   "competition": "Under 10",
-   "home": {
-    "id": "fusion-fc-u10-black",
-    "name": "Fusion FC U10 Black"
-   },
-   "away": {
-    "id": "vale-juniors-congleton-u10",
-    "name": "Vale Juniors Congleton U10"
-   },
-   "venue": "DIMENSIONS LEISURE CENTRE",
-   "status": null,
-   "league": "North Staffs Junior Youth League"
-  },
-  {
-   "id": "30990576",
-   "type": "League",
-   "date": "2026-12-13",
-   "time": "17:00",
-   "competition": "Under 10",
-   "home": {
-    "id": "fusion-fc-u10-green",
-    "name": "Fusion FC U10 Green"
-   },
-   "away": {
-    "id": "chatterley-vics-fc-u10-s",
-    "name": "Chatterley Vics FC U10 's"
-   },
-   "venue": "DIMENSIONS LEISURE CENTRE",
-   "status": null,
-   "league": "North Staffs Junior Youth League"
-  },
-  {
-   "id": "30990577",
-   "type": "League",
-   "date": "2026-12-13",
-   "time": "17:00",
-   "competition": "Under 10",
-   "home": {
-    "id": "fusion-fc-u10-pu-green",
-    "name": "Fusion FC U10 PU Green"
-   },
-   "away": {
-    "id": "x-cel-u10-x-cel-vipers",
-    "name": "X-CEL U10 X-CEL Vipers"
-   },
-   "venue": "DIMENSIONS LEISURE CENTRE",
-   "status": null,
-   "league": "North Staffs Junior Youth League"
-  },
-  {
    "id": "30990578",
    "type": "League",
    "date": "2026-12-13",
-   "time": "17:00",
+   "time": "09:00",
    "competition": "Under 11",
    "home": {
     "id": "fusion-fc-u11",
