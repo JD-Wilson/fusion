@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-10T07:28:22.625Z",
+ "scrapedAt": "2026-12-12T09:16:40.324Z",
  "leagues": [
   {
    "name": "Staffordshire Junior Football League",
@@ -40,6 +40,52 @@
   "Fusion FC U9 Fusion FC White"
  ],
  "results": [
+  {
+   "id": "31096910",
+   "type": "League",
+   "date": "2026-12-12",
+   "time": "09:00",
+   "competition": "Under 10",
+   "home": {
+    "id": "fusion-fc-u10-fusion-fc-pu",
+    "name": "Fusion FC U10 Fusion FC PU"
+   },
+   "away": {
+    "id": "chesterton-a-f-c-juniors-u10-chesterton",
+    "name": "Chesterton A.F.C. Juniors U10 Chesterton"
+   },
+   "venue": null,
+   "status": "Postponed",
+   "hidden": false,
+   "homeScore": null,
+   "awayScore": null,
+   "penalties": null,
+   "afterExtraTime": false,
+   "league": "Staffordshire Junior Football League"
+  },
+  {
+   "id": "31096895",
+   "type": "League",
+   "date": "2026-12-12",
+   "time": "09:00",
+   "competition": "Under 8",
+   "home": {
+    "id": "fusion-fc-u8-fusion-fc-white",
+    "name": "Fusion FC U8 Fusion FC White"
+   },
+   "away": {
+    "id": "pro-level-u8-black",
+    "name": "Pro Level U8 Black"
+   },
+   "venue": null,
+   "status": null,
+   "hidden": true,
+   "homeScore": null,
+   "awayScore": null,
+   "penalties": null,
+   "afterExtraTime": false,
+   "league": "Staffordshire Junior Football League"
+  },
   {
    "id": "31096855",
    "type": "League",
@@ -5697,24 +5743,6 @@
     "name": "Fusion FC U8 Fusion FC"
    },
    "venue": "ALSAGER LEISURE CENTRE",
-   "status": null,
-   "league": "Staffordshire Junior Football League"
-  },
-  {
-   "id": "31096895",
-   "type": "League",
-   "date": "2026-12-12",
-   "time": "09:00",
-   "competition": "Under 8",
-   "home": {
-    "id": "fusion-fc-u8-fusion-fc-white",
-    "name": "Fusion FC U8 Fusion FC White"
-   },
-   "away": {
-    "id": "pro-level-u8-black",
-    "name": "Pro Level U8 Black"
-   },
-   "venue": "DIMENSIONS LEISURE CENTRE",
    "status": null,
    "league": "Staffordshire Junior Football League"
   },
