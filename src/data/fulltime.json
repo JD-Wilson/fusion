@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-12T09:16:40.324Z",
+ "scrapedAt": "2026-12-13T04:59:19.904Z",
  "leagues": [
   {
    "name": "Staffordshire Junior Football League",
@@ -41,6 +41,29 @@
  ],
  "results": [
   {
+   "id": "31101050",
+   "type": "League",
+   "date": "2026-12-12",
+   "time": "10:00",
+   "competition": "Under 10",
+   "home": {
+    "id": "stone-old-alleynians-juniors-u10-stars",
+    "name": "Stone Old Alleynians Juniors U10 Stars"
+   },
+   "away": {
+    "id": "fusion-fc-u10-fusion-fc-gold",
+    "name": "Fusion FC U10 Fusion FC Gold"
+   },
+   "venue": null,
+   "status": null,
+   "hidden": true,
+   "homeScore": null,
+   "awayScore": null,
+   "penalties": null,
+   "afterExtraTime": false,
+   "league": "Staffordshire Junior Football League"
+  },
+  {
    "id": "31096910",
    "type": "League",
    "date": "2026-12-12",
@@ -57,6 +80,29 @@
    "venue": null,
    "status": "Postponed",
    "hidden": false,
+   "homeScore": null,
+   "awayScore": null,
+   "penalties": null,
+   "afterExtraTime": false,
+   "league": "Staffordshire Junior Football League"
+  },
+  {
+   "id": "31096877",
+   "type": "League",
+   "date": "2026-12-12",
+   "time": "09:00",
+   "competition": "Under 8",
+   "home": {
+    "id": "dna-football-club-monaco",
+    "name": "DNA Football Club Monaco"
+   },
+   "away": {
+    "id": "fusion-fc-u8-fusion-fc",
+    "name": "Fusion FC U8 Fusion FC"
+   },
+   "venue": null,
+   "status": null,
+   "hidden": true,
    "homeScore": null,
    "awayScore": null,
    "penalties": null,
@@ -5693,24 +5739,6 @@
    "league": "Staffordshire Junior Football League"
   },
   {
-   "id": "31101050",
-   "type": "League",
-   "date": "2026-12-12",
-   "time": "10:00",
-   "competition": "Under 10",
-   "home": {
-    "id": "stone-old-alleynians-juniors-u10-stars",
-    "name": "Stone Old Alleynians Juniors U10 Stars"
-   },
-   "away": {
-    "id": "fusion-fc-u10-fusion-fc-gold",
-    "name": "Fusion FC U10 Fusion FC Gold"
-   },
-   "venue": "THE CROSSING COMMUNITY CENTRE",
-   "status": null,
-   "league": "Staffordshire Junior Football League"
-  },
-  {
    "id": "31096916",
    "type": "League",
    "date": "2026-12-12",
@@ -5725,24 +5753,6 @@
     "name": "Fusion FC U9 Fusion FC White"
    },
    "venue": "BIRCHENWOOD PLAYING FIELDS",
-   "status": null,
-   "league": "Staffordshire Junior Football League"
-  },
-  {
-   "id": "31096877",
-   "type": "League",
-   "date": "2026-12-12",
-   "time": "09:00",
-   "competition": "Under 8",
-   "home": {
-    "id": "dna-football-club-monaco",
-    "name": "DNA Football Club Monaco"
-   },
-   "away": {
-    "id": "fusion-fc-u8-fusion-fc",
-    "name": "Fusion FC U8 Fusion FC"
-   },
-   "venue": "ALSAGER LEISURE CENTRE",
    "status": null,
    "league": "Staffordshire Junior Football League"
   },
