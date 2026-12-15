@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-14T04:03:22.250Z",
+ "scrapedAt": "2026-12-15T04:22:47.418Z",
  "leagues": [
   {
    "name": "Staffordshire Junior Football League",
@@ -41,6 +41,29 @@
  ],
  "results": [
   {
+   "id": "31096915",
+   "type": "League",
+   "date": "2026-12-12",
+   "time": "10:00",
+   "competition": "Under 10",
+   "home": {
+    "id": "six-towns-sport-and-community-u10-six-town",
+    "name": "Six Towns Sport & Community U10 Six Town"
+   },
+   "away": {
+    "id": "fusion-fc-u10-fusion-fc-white",
+    "name": "Fusion FC U10 Fusion FC White"
+   },
+   "venue": null,
+   "status": "Postponed",
+   "hidden": false,
+   "homeScore": null,
+   "awayScore": null,
+   "penalties": null,
+   "afterExtraTime": false,
+   "league": "Staffordshire Junior Football League"
+  },
+  {
    "id": "31101050",
    "type": "League",
    "date": "2026-12-12",
@@ -53,6 +76,29 @@
    "away": {
     "id": "fusion-fc-u10-fusion-fc-gold",
     "name": "Fusion FC U10 Fusion FC Gold"
+   },
+   "venue": null,
+   "status": null,
+   "hidden": true,
+   "homeScore": null,
+   "awayScore": null,
+   "penalties": null,
+   "afterExtraTime": false,
+   "league": "Staffordshire Junior Football League"
+  },
+  {
+   "id": "31096892",
+   "type": "League",
+   "date": "2026-12-12",
+   "time": "09:00",
+   "competition": "Under 10",
+   "home": {
+    "id": "dna-football-club-roma",
+    "name": "DNA Football Club Roma"
+   },
+   "away": {
+    "id": "fusion-fc-u10-fusion-fc",
+    "name": "Fusion FC U10 Fusion FC"
    },
    "venue": null,
    "status": null,
@@ -2293,6 +2339,29 @@
    "penalties": null,
    "afterExtraTime": false,
    "league": "Staffordshire Junior Football League"
+  },
+  {
+   "id": "30990580",
+   "type": "League",
+   "date": "2026-12-13",
+   "time": "10:10",
+   "competition": "Under 8",
+   "home": {
+    "id": "fusion-fc-u8-green",
+    "name": "Fusion FC U8 Green"
+   },
+   "away": {
+    "id": "kidsgrove-athletic-youth-u8",
+    "name": "Kidsgrove Athletic Youth U8"
+   },
+   "venue": null,
+   "status": null,
+   "hidden": true,
+   "homeScore": null,
+   "awayScore": null,
+   "penalties": null,
+   "afterExtraTime": false,
+   "league": "North Staffs Junior Youth League"
   },
   {
    "id": "30990640",
@@ -5851,24 +5920,6 @@
    "league": "Staffordshire Junior Football League"
   },
   {
-   "id": "31096892",
-   "type": "League",
-   "date": "2026-12-12",
-   "time": "09:00",
-   "competition": "Under 10",
-   "home": {
-    "id": "dna-football-club-roma",
-    "name": "DNA Football Club Roma"
-   },
-   "away": {
-    "id": "fusion-fc-u10-fusion-fc",
-    "name": "Fusion FC U10 Fusion FC"
-   },
-   "venue": "THE DISCOVERY ACADEMY",
-   "status": null,
-   "league": "Staffordshire Junior Football League"
-  },
-  {
    "id": "31096910",
    "type": "League",
    "date": "2026-12-12",
@@ -5901,7 +5952,7 @@
     "name": "Fusion FC U10 Fusion FC White"
    },
    "venue": "SUTHERLAND PRIMARY ACADEMY",
-   "status": null,
+   "status": "Postponed",
    "league": "Staffordshire Junior Football League"
   },
   {
@@ -6315,24 +6366,6 @@
     "name": "Biddulph Town FC U7 Vale"
    },
    "venue": "ST LUKES C OF E ACADEMY",
-   "status": null,
-   "league": "North Staffs Junior Youth League"
-  },
-  {
-   "id": "30990580",
-   "type": "League",
-   "date": "2026-12-13",
-   "time": "10:10",
-   "competition": "Under 8",
-   "home": {
-    "id": "fusion-fc-u8-green",
-    "name": "Fusion FC U8 Green"
-   },
-   "away": {
-    "id": "kidsgrove-athletic-youth-u8",
-    "name": "Kidsgrove Athletic Youth U8"
-   },
-   "venue": "DIMENSIONS LEISURE CENTRE",
    "status": null,
    "league": "North Staffs Junior Youth League"
   },
