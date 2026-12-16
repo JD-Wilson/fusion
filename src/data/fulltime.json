@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-15T04:22:47.418Z",
+ "scrapedAt": "2026-12-16T23:52:15.023Z",
  "leagues": [
   {
    "name": "Staffordshire Junior Football League",
@@ -149,6 +149,29 @@
    "venue": null,
    "status": null,
    "hidden": true,
+   "homeScore": null,
+   "awayScore": null,
+   "penalties": null,
+   "afterExtraTime": false,
+   "league": "Staffordshire Junior Football League"
+  },
+  {
+   "id": "31096916",
+   "type": "League",
+   "date": "2026-12-12",
+   "time": "10:00",
+   "competition": "Under 9",
+   "home": {
+    "id": "kidsgrove-saints-fc-u9-knights",
+    "name": "Kidsgrove Saints FC U9 Knights"
+   },
+   "away": {
+    "id": "fusion-fc-u9-fusion-fc-white",
+    "name": "Fusion FC U9 Fusion FC White"
+   },
+   "venue": null,
+   "status": "Postponed",
+   "hidden": false,
    "homeScore": null,
    "awayScore": null,
    "penalties": null,
@@ -425,6 +448,29 @@
    "venue": null,
    "status": null,
    "hidden": true,
+   "homeScore": null,
+   "awayScore": null,
+   "penalties": null,
+   "afterExtraTime": false,
+   "league": "Staffordshire Junior Football League"
+  },
+  {
+   "id": "31101048",
+   "type": "League",
+   "date": "2026-11-28",
+   "time": "10:00",
+   "competition": "Under 10",
+   "home": {
+    "id": "fusion-fc-u10-fusion-fc-gold",
+    "name": "Fusion FC U10 Fusion FC Gold"
+   },
+   "away": {
+    "id": "willaston-white-star-u10-willaston-white",
+    "name": "Willaston White Star U10 Willaston White"
+   },
+   "venue": null,
+   "status": "Postponed",
+   "hidden": false,
    "homeScore": null,
    "awayScore": null,
    "penalties": null,
@@ -2449,6 +2495,29 @@
    "venue": null,
    "status": null,
    "hidden": true,
+   "homeScore": null,
+   "awayScore": null,
+   "penalties": null,
+   "afterExtraTime": false,
+   "league": "North Staffs Junior Youth League"
+  },
+  {
+   "id": "30990576",
+   "type": "League",
+   "date": "2026-12-13",
+   "time": "12:00",
+   "competition": "Under 10",
+   "home": {
+    "id": "chatterley-vics-fc-u10-s",
+    "name": "Chatterley Vics FC U10 's"
+   },
+   "away": {
+    "id": "fusion-fc-u10-green",
+    "name": "Fusion FC U10 Green"
+   },
+   "venue": null,
+   "status": "Postponed",
+   "hidden": false,
    "homeScore": null,
    "awayScore": null,
    "penalties": null,
@@ -5862,7 +5931,7 @@
     "name": "Willaston White Star U10 Willaston White"
    },
    "venue": "DIMENSIONS LEISURE CENTRE",
-   "status": null,
+   "status": "Postponed",
    "league": "Staffordshire Junior Football League"
   },
   {
@@ -5970,7 +6039,7 @@
     "name": "Fusion FC U9 Fusion FC White"
    },
    "venue": "BIRCHENWOOD PLAYING FIELDS",
-   "status": null,
+   "status": "Postponed",
    "league": "Staffordshire Junior Football League"
   },
   {
@@ -6370,24 +6439,6 @@
    "league": "North Staffs Junior Youth League"
   },
   {
-   "id": "30990603",
-   "type": "League",
-   "date": "2026-12-13",
-   "time": "12:00",
-   "competition": "Under 9",
-   "home": {
-    "id": "newcastle-strikers-u9",
-    "name": "Newcastle Strikers U9"
-   },
-   "away": {
-    "id": "fusion-fc-u9-fusion-fc-green",
-    "name": "Fusion FC U9 Fusion FC Green"
-   },
-   "venue": "POOL DAM PLAYING FIELDS Pitch 1",
-   "status": null,
-   "league": "North Staffs Junior Youth League"
-  },
-  {
    "id": "30990576",
    "type": "League",
    "date": "2026-12-13",
@@ -6402,7 +6453,7 @@
     "name": "Fusion FC U10 Green"
    },
    "venue": "THE KING'S CE ACADEMY",
-   "status": null,
+   "status": "Postponed",
    "league": "North Staffs Junior Youth League"
   }
  ],
